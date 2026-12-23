@@ -149,7 +149,7 @@ const pdp=id=>{const c=C[id],ks=c?c.slice(1):[id],b=B[ks[0]],ph=c?[id,...ks.flat
 <section class="band mist"><div class="in"><h2>You may also like</h2><div class="grid">${(c?ks.concat(cids.filter(i=>i!=id)):cids.filter(i=>C[i].includes(id)).concat(order.filter(i=>i!=id))).slice(0,4).map(card).join('')}</div></div></section><div class="stick"><div class="sn"><b class="nv">${x.t}</b><span class="pv">${cost(id)}</span></div><button class="btn alt bv" id="sb" data-add="${id}">Add to cart</button><button class="btn by" id="sy" data-buy="${id}">Buy now</button></div>`};
 let shown;
 // the desktop bar appears once the main buttons have scrolled away; on phones it is always there
-const watch=()=>{const m=$('#ab');document.body.classList.toggle('past',!!m&&(innerWidth<761||m.getBoundingClientRect().bottom<70))};
+const watch=()=>{const m=$('#ab');document.body.classList.toggle('past',!!m)};
 const show=first=>{const h=location.hash.slice(1)||'home',[a,...r]=h.split('-'),q=r.join('-'),v=$('#view'),k=a=='p'&&(B[q]||C[q])?h:a=='shop'&&q?h:'home';
  if($('#menu').open)$('#menu').close();
  if(k!=shown){shown=k;v.innerHTML=k=='home'?home():a=='p'?pdp(q):shop(q);watch();if(!first)v.focus({preventScroll:true})}
