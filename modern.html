@@ -168,7 +168,7 @@ const heart=id=>`<button class="wish" data-wish="${id}"><svg viewBox="0 0 24 24"
 Object.assign(VS,{heart,PG,opts,other,save,sizes,spec,order,TH,card,sh,parts,run({home,pdp,after=()=>{}}){
  let shown;
  // the extra buy bar only appears once the main button has scrolled away
- const watch=()=>{const m=$('#ab');document.body.classList.toggle('past',!!m)};
+ const watch=()=>{const m=$('#ab');document.body.classList.toggle('past',!!m&&(innerWidth<761||m.getBoundingClientRect().bottom<70))};
  const hearts=()=>{const w=VS.get('wish',[]);document.querySelectorAll('[data-wish]').forEach(b=>{const on=w.includes(b.dataset.wish);b.setAttribute('aria-pressed',on);b.setAttribute('aria-label',on?'Saved. Tap to remove':'Save for later')})};
  document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const d=b.dataset;
   if(d.wish){const w=VS.get('wish',[]);VS.set('wish',w.includes(d.wish)?w.filter(x=>x!=d.wish):[...w,d.wish]);hearts()}
