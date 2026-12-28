@@ -125,14 +125,17 @@ html{-webkit-text-size-adjust:100%;text-size-adjust:100%}a,button,label,summary{
 .tag:empty,.sv:empty{display:none}
 #foot address{font-style:normal;margin:0 0 1em;max-width:34ch}
 /* bottom bar that slides up on scroll, and the floating WhatsApp button on product pages */
-.waf{display:none}body:has(.stick).fl .waf{display:block;position:fixed;right:26px;bottom:26px;z-index:7;width:52px;height:52px}.waf a{display:block;height:100%;filter:drop-shadow(0 4px 10px #12355b55)}.waf svg.wa{width:100%;height:100%;display:block}
-.waf button{position:absolute;right:-20px;top:-22px;width:44px;height:44px;border:0;background:none;padding:0;display:grid;place-items:center;cursor:pointer;opacity:0;visibility:hidden;transform:scale(.5);transition:opacity .2s,transform .2s,visibility .2s}.sc .waf button{opacity:1;visibility:visible;transform:none}.waf button span{display:grid;place-items:center;width:22px;height:22px;border-radius:50%;background:#fff;box-shadow:0 2px 7px #12355b55}.waf button svg{width:12px;fill:none;stroke:var(--ink);stroke-width:3;stroke-linecap:round}
+.waf{display:none}body:has(.stick).fl .waf{display:block;position:fixed;right:26px;bottom:26px;z-index:7;width:46px;height:46px}.waf a{display:block;height:100%;filter:drop-shadow(0 1px 2px #12355b2e)}.waf svg.wa{width:100%;height:100%;display:block}
+.waf button{position:absolute;right:-20px;top:-22px;width:44px;height:44px;border:0;background:none;padding:0;display:grid;place-items:center;cursor:pointer;opacity:0;visibility:hidden;transform:scale(.5);transition:opacity .2s,transform .2s,visibility .2s}.sc .waf button{opacity:1;visibility:visible;transform:none}.waf button span{display:grid;place-items:center;width:22px;height:22px;border-radius:50%;background:#fff;border:1.5px solid var(--act)}.waf button svg{width:11px;fill:none;stroke:var(--act);stroke-width:3;stroke-linecap:round}
 @media(min-width:761px) and (max-width:1320px){body:has(.stick).fl .waf{bottom:104px;right:20px}}
 @media(max-width:760px){body:has(.stick).fl .waf{width:44px;height:44px;right:34px;bottom:calc(118px + env(safe-area-inset-bottom))}
 .bnav{transform:translateY(110%);visibility:hidden;transition:transform .3s ease,visibility .3s;padding:10px 6px calc(8px + env(safe-area-inset-bottom))}.bar .bnav{transform:none;visibility:visible}.bnav a{font-weight:500;font-size:13.5px}.bnav svg{width:27px;height:27px;margin-bottom:3px;stroke-width:1.5;stroke-linecap:round}.bnav svg.wa{stroke:none}}
 @media(max-width:760px) and (max-height:480px) and (orientation:landscape){body:has(.stick).fl .waf{bottom:84px;right:max(26px,env(safe-area-inset-right))}}
 @media(prefers-reduced-motion:reduce){.bnav,.waf button{transition:none}}
-.tl{display:flex;align-items:center;gap:14px}.tl h1{flex:1;min-width:0}.wt{flex:none;width:44px;height:44px;margin-right:4px;filter:drop-shadow(0 4px 10px #12355b55)}.wt svg{width:100%;height:100%;display:block}.fl .wt{visibility:hidden}
+.tl{display:flex;align-items:center;gap:14px}.tl h1{flex:1;min-width:0}.wt{flex:none;width:44px;height:44px;margin-right:4px}.wt svg{width:100%;height:100%;display:block}.fl .wt{visibility:hidden}
+/* product page WhatsApp logo: white inside, blue border and phone */
+.waf path:first-child,.wt path:first-child{fill:#fff}.waf a path:last-child,.wt path:last-child{fill:var(--act)}
+@media(min-width:761px){.wt{width:40px;height:40px}}
 </style></head><body>
 <div class="demo">Demo store. No real orders.</div>
 <header class="head"><button class="ic menu" data-menu aria-label="Open menu"><svg viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button><a class="logo" href="#home"><img src="img/logo.png" alt="Vanar Sena"></a><nav aria-label="Main"><a href="#shop-single">Books</a><a href="#shop-combos">Combos</a><a href="#community">Vanar Sena Community</a><a href="#why">Our Story</a><a href="#help">Help</a></nav><button class="ic cart" data-bag aria-label="Open cart"><svg viewBox="0 0 24 24"><path d="M5 8h14l-1 12H6zM9 8V6a3 3 0 0 1 6 0v2"/></svg><span data-count>0</span></button></header>
