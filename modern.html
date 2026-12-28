@@ -162,7 +162,7 @@ return {desc,$,rs,get,set,B,C,PK,ids,cids,combo,item,cost,img,need,slot,faq,bag,
 </script>
 <script>// Pages, routes and controls shared by the modern and heritage demos. Each demo supplies its own home and product templates.
 {
-const {$,B,C,PK,ids,cids,item,cost,img,need,slot,bag}=VS,order=['darshan','pooja','bell','ram'];
+const {$,B,C,PK,ids,cids,item,cost,img,need,slot,bag}=VS,order=['ram','darshan','pooja','bell'];
 const TH={ram:['Lord Ram Activities','Books and combos with Lord Ram / Ram Naam activities.','setu',['ram','pooja']],gods:['Gods & Mythology','Books and combos on Hindu gods and mythology.','darshan3',['darshan']],aarti:['Aartis & Mantras','Books and combos with aartis and mantras.','bell7',['bell']],puja:['Puja Traditions','Books and combos on puja traditions.','pooja4',['pooja']]};
 const sh=k=>B[k].t.replace(/ (Activity |Kids )?Book.*$/,'');
 const LIFE={darshan:'darshan_1',pooja:'pooja_1',bell:'bell_1',ram:'ram_1'},plus='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>';
@@ -213,7 +213,7 @@ const DO=[['bell7','Read the aarti','bell'],['darshan3','See the gods rise in 3D
 const VD=[['bell2','bell','Ringing the bell'],['darshan5','darshan','A pop-up opening'],['pooja11','pooja','Cleaning the mandir'],['ram3','ram','Tracing Ram naam']];
 const home=()=>`<section class="cir" aria-label="Shop by book"><div>${CI.map(c=>`<a href="#p-${c[0]}"><i><img src="img/cut-${c[0]}.webp" alt=""></i>${c[1]}</a>`).join('')}<a href="#shop-combos"><i class="duo2"><img src="img/cut-ram.webp" alt=""><img src="img/cut-pooja.webp" alt=""></i>Combos</a><a href="#shop-all"><i class="all">All</i>All books</a></div></section>
 <section class="ban"><div><div class="tx"><h1>Devotional activity books for little ones</h1><p>Little ones don't only read about bhakti. They do it.</p><a class="btn" href="#shop-single">Shop books</a></div><div class="set" role="img" aria-label="The four Vanar Sena books standing together"><img src="img/cut-ram.webp" alt=""><img src="img/cut-darshan.webp" alt=""><img src="img/cut-bell.webp" alt=""><img src="img/cut-pooja.webp" alt=""></div></div></section>
-<section class="band"><div class="in"><div class="hd"><h2>Our four books</h2><a href="#shop-all">View all</a></div><div class="grid">${order.map(card).join('')}</div></div></section>
+<section class="band"><div class="in"><div class="hd"><h2>Our Bestsellers</h2><a href="#shop-all">View all</a></div><div class="grid">${order.map(card).join('')}</div></div></section>
 <section class="band"><div class="in"><div class="hd"><h2>Shop from videos</h2></div><div class="vids">${VD.map(v=>`<article>${img(v[0])}<span class="pl"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span><em>Add video: ${v[2].toLowerCase()}</em><a href="#p-${v[1]}"><img src="img/cut-${v[1]}.webp" alt=""><span>${sh(v[1])}<b>₹199</b></span></a></article>`).join('')}</div></div></section>
 <section class="band"><div class="in"><div class="hd"><h2>Two books together, ₹349</h2><a href="#shop-combos">See all 6</a></div><div class="grid g3">${cids.slice(0,3).map(card).join('')}</div></div></section>
 <section class="band sheet"><div class="in"><div class="hd"><h2>What little hands will do</h2></div><div class="ben">${DO.map(x=>`<a href="#p-${x[2]}"${x[3]?' class="w"':''}><span>${img(x[0])}</span><b>${x[1]}</b></a>`).join('')}</div></div></section>
