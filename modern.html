@@ -220,7 +220,7 @@ document.addEventListener('touchend',e=>{if(sx==null)return;const t=e.changedTou
 const {$,B,C,PK,cids,item,cost,img,slot,faq,need,order,card,parts,PG,opts,other,save,sizes,spec,sh,heart,TH,get,set}=VS;
 const CI=[['darshan','3D Popup'],['pooja','Puja'],['bell','Aarti'],['ram','Likho Ram']];
 const DO=[['bell7','Read the aarti','bell'],['darshan3','See the gods rise in 3D','darshan','w'],['pooja4','Place the teeka','pooja'],['setu','Build the Ram Setu','ram','w'],['ram6','Solve the maze','ram'],['darshan6','Meet Krishna','darshan']];
-const VD=['bell','darshan','pooja','ram'];
+const VD=['ram','bell','darshan','pooja'];
 const home=()=>`<section class="cir" aria-label="Shop by book"><div>${CI.map(c=>`<a href="#p-${c[0]}"><i><img src="img/cut-${c[0]}.webp" alt=""></i>${c[1]}</a>`).join('')}<a href="#shop-combos"><i class="duo2"><img src="img/cut-ram.webp" alt=""><img src="img/cut-pooja.webp" alt=""></i>Combos</a><a href="#shop-all"><i class="all">All</i>All books</a></div></section>
 <section class="ban"><div><div class="tx"><h1>Devotional activity books for little ones</h1><p>Little ones don't only read about bhakti. They do it.</p><a class="btn" href="#shop-single">Shop books</a></div><div class="set" role="img" aria-label="The four Vanar Sena books standing together"><img src="img/cut-ram.webp" alt=""><img src="img/cut-darshan.webp" alt=""><img src="img/cut-bell.webp" alt=""><img src="img/cut-pooja.webp" alt=""></div></div></section>
 <section class="band"><div class="in"><div class="hd"><h2>Our Bestsellers</h2><a href="#shop-all">View all</a></div><div class="grid">${order.map(card).join('')}</div></div></section>
